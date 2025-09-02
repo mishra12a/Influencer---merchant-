@@ -1,0 +1,6 @@
+name = "theme-extension"
+type = "theme_app_extension"
+
+[[blocks]]
+name = "Sadab Payment Button"
+target = "order-status"  

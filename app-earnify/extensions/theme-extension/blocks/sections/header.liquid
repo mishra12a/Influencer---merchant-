@@ -1,0 +1,23 @@
+<div>
+  <h2>Custom Header Section</h2>
+  
+  {% for block in section.blocks %}
+    <div>
+      {% render block %}
+    </div>
+  {% endfor %}
+</div>
+
+{% schema %}
+{
+  "name": "Custom Header Section",
+  "max_blocks": 5,
+  "blocks": [
+    {
+      "type": "earnify-header-block",
+      "name": "Earnify Header Block"
+    }
+  ],
+  "settings": []
+}
+{% endschema %}
